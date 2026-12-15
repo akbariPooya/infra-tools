@@ -1,0 +1,6 @@
+users:
+  admin:
+  #  password: "alod@-0dfmp32e2rovjowdm230#3=-fd"
+    password: "$2a$12$HEbzxWuX3ipNIkSScSk9yOKvEptpfhRyoSTFJkKrPsxOF/97aEd72"
+    name: Administrator
+    email: admin@example.com
